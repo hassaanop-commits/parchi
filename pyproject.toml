@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parchi"
+version = "0.1.0"
+description = "Turn WhatsApp order messages (Roman Urdu, English, Urdu) into structured cash-on-delivery orders, with missing-info questions and a Roman Urdu confirmation message."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Muhammad Hassaan"}]
+keywords = ["whatsapp", "orders", "cod", "e-commerce", "pakistan", "roman-urdu", "urdu", "information-extraction"]
+dependencies = [
+    "raqam @ git+https://github.com/hassaanop-commits/raqam.git",
+    "pata @ git+https://github.com/hassaanop-commits/pata.git",
+]
+
+[project.scripts]
+parchi = "parchi:main"
+
+[tool.setuptools]
+py-modules = ["parchi"]
